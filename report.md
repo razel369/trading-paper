@@ -1,5 +1,5 @@
 # Paper trading — signal for the close of 2026-11-25
-_Generated 2026-11-25 22:45 New York time. Research only, not investment advice._
+_Generated 2026-11-26 22:46 New York time. Research only, not investment advice._
 
 ## Tonight's orders (buy MOC at the close, sell overnight legs MOO at the next open)
 
@@ -43,26 +43,26 @@ SOXX above 200-day MA: **False**. Leg M' picks: **none (cash)**
 
 ```
        dv20_$M  above200  m250_bp
-NVDA   57470.5     False     21.2
-MU     26694.7     False     44.2
-AMD    22741.3     False     19.3
-AAPL   17908.9      True      1.8
-MSFT   15861.2      True      4.7
-SPCX   14358.3     False      NaN
-AMZN   14136.5     False      8.0
-TSLA   13477.5     False     -3.6
-GOOGL  12832.3     False     -0.4
-META   11235.7     False      7.4
-AVGO   10496.4     False     17.1
-INTC    9626.7     False     22.4
-GOOG    8425.7     False     -3.0
-TSM     7130.0     False     27.0
-MRVL    5513.3     False     44.1
-ORCL    4855.8     False      5.5
+NVDA   57494.4     False     21.2
+MU     26710.3     False     44.2
+AMD    22747.2     False     19.3
+AAPL   17909.7      True      1.8
+MSFT   15861.9      True      4.7
+SPCX   14364.7     False      NaN
+AMZN   14139.0     False      8.0
+TSLA   13479.9     False     -3.6
+GOOGL  12834.0     False     -0.4
+META   11237.8     False      7.4
+AVGO   10497.7     False     17.1
+INTC    9628.5     False     22.4
+GOOG    8426.8     False     -3.0
+TSM     7132.5     False     27.0
+MRVL    5514.4     False     44.1
+ORCL    4856.7     False      5.5
 LLY     4628.6      True     22.9
-PLTR    4289.5      True      5.8
-NBIS    3933.1     False     31.1
-LITE    3930.1     False     45.2
+PLTR    4290.1      True      5.8
+NBIS    3935.6     False     31.1
+LITE    3930.9     False     45.2
 ```
 
 ## Performance since start (model = synthetic leverage as in backtests; real = actual funds)
