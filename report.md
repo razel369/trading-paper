@@ -1,5 +1,5 @@
-# Paper trading — signal for the close of 2026-12-01
-_Generated 2026-12-02 12:00 New York time. Research only, not investment advice._
+# Paper trading — signal for the close of 2026-12-02
+_Generated 2026-12-03 16:09 New York time. Research only, not investment advice._
 
 ## Tonight's orders (buy MOC at the close, sell overnight legs MOO at the next open)
 
@@ -47,35 +47,35 @@ SOXX above 200-day MA: **False**. Leg M' picks: **BE, LLY, AMD, META, AMZN**
 
 ```
        dv20_$M  above200  m250_bp
-NVDA   59107.2     False     22.6
-MU     26701.8     False     48.9
-AMD    22291.5      True     22.6
-AAPL   17086.7      True      1.9
-MSFT   15115.1      True      5.5
-SPCX   14005.4     False      NaN
-TSLA   13550.9      True     -0.1
-AMZN   12803.3      True      8.1
-GOOGL  11232.4     False      0.6
-AVGO   10576.4     False     20.5
-META   10336.7      True      9.0
-INTC    7735.9     False     24.6
-GOOG    7372.9     False     -1.9
-TSM     6986.7     False     30.0
-MRVL    4884.9     False     49.4
-LLY     4444.2      True     24.0
-ORCL    4389.6     False      7.9
-PLTR    4139.4      True      8.0
-NBIS    3858.2     False     35.2
-BE      3631.8      True     68.2
+NVDA   59641.4     False     21.8
+MU     26993.1     False     48.4
+AMD    21972.6      True     21.6
+AAPL   16581.3      True      2.0
+MSFT   15143.6      True      6.7
+SPCX   13898.3     False      NaN
+TSLA   13576.0      True     -0.8
+AMZN   13078.3      True      8.7
+GOOGL  11266.7     False      0.4
+AVGO   10591.5     False     20.4
+META   10301.1      True      9.4
+INTC    7566.9     False     23.6
+GOOG    7350.4     False     -2.0
+TSM     6959.5     False     29.4
+MRVL    4934.9     False     44.0
+LLY     4484.0      True     24.4
+ORCL    3988.7     False      7.5
+PLTR    3842.7      True      8.1
+NBIS    3842.4     False     34.1
+BE      3668.3      True     67.8
 ```
 
 ## Performance since start (model = synthetic leverage as in backtests; real = actual funds)
 
 | strategy | nights | model | real | last 5 real |
 |---|---|---|---|---|
-| V6 | 36 | -23.8% | -21.9% | -1.6 -2.2 +0.0 +0.5 -0.1 |
-| LegM | 36 | -18.1% | -15.2% | -3.3 -4.3 +0.0 +1.0 -0.2 |
-| V6A | 36 | -21.7% | -19.7% | -1.3 +0.0 +0.0 +0.1 -0.0 |
-| LegMA | 36 | -13.4% | -10.2% | -2.7 +0.0 +0.0 +0.2 -0.1 |
-| V8 | 36 | -8.8% | -7.2% | -1.4 -1.8 +1.2 +0.4 +0.4 |
-| V7 | 36 | -17.9% | -14.9% | -3.3 -4.3 +1.7 +1.0 -0.2 |
+| V6 | 37 | -24.3% | -22.1% | -2.2 +0.0 +0.5 -0.1 -0.2 |
+| LegM | 37 | -19.2% | -15.6% | -4.3 +0.0 +1.0 -0.2 -0.4 |
+| V6A | 37 | -22.5% | -20.1% | +0.0 +0.0 +0.1 -0.0 -0.5 |
+| LegMA | 37 | -15.0% | -11.1% | +0.0 +0.0 +0.2 -0.1 -1.0 |
+| V8 | 37 | -9.7% | -7.7% | -1.8 +1.2 +0.4 +0.4 -0.5 |
+| V7 | 37 | -18.9% | -15.3% | -4.3 +1.7 +1.0 -0.2 -0.4 |
