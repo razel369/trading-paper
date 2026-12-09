@@ -1,5 +1,5 @@
-# Paper trading — signal for the close of 2026-12-07
-_Generated 2026-12-08 02:16 New York time. Research only, not investment advice._
+# Paper trading — signal for the close of 2026-12-08
+_Generated 2026-12-09 01:06 New York time. Research only, not investment advice._
 
 ## Tonight's orders (buy MOC at the close, sell overnight legs MOO at the next open)
 
@@ -24,8 +24,8 @@ _Generated 2026-12-08 02:16 New York time. Research only, not investment advice.
 - 20% LLYX (2x LLY) — overnight
 
 **V8** — 50%: best 2 of 8 liquid 3x funds by m250 + 50% LegMA (round 15, forward test)
+- 25% UDOW (3x DIA) — overnight
 - 25% FAS (3x XLF) — overnight
-- 25% LABU (3x XBI) — overnight
 - 10% LLYX (2x LLY) — overnight
 
 **V7** — Leg M', trend sleeve when idle (withdrawn, comparison)
@@ -41,35 +41,35 @@ SOXX above 200-day MA: **False**. Leg M' picks: **LLY, META, AMZN, MSFT, AAPL**
 
 ```
        dv20_$M  above200  m250_bp
-NVDA   60249.7     False     14.3
-MU     25155.0     False     44.0
-AMD    20204.7     False     17.6
-AAPL   14650.7      True      2.7
-MSFT   13499.9      True      5.6
-TSLA   13155.7     False     -5.0
-SPCX   12636.2     False      NaN
-SNDK   11593.2     False     44.5
-AMZN   11485.1      True      7.5
-GOOGL  10425.5     False      0.2
-AVGO   10023.7     False     15.8
-META    9201.8      True      7.6
-GOOG    6701.2     False     -2.3
-INTC    6699.6     False     19.4
-TSM     6243.5     False     25.1
-MRVL    4570.5     False     43.0
-LLY     4243.5      True     25.2
-NBIS    3647.0     False     30.5
-CRWV    3541.2     False      5.1
-PANW    3409.6      True     -3.5
+NVDA   57630.4     False     14.3
+MU     24819.4     False     44.7
+AMD    19314.6     False     18.0
+AAPL   14470.2      True      2.8
+MSFT   13461.7      True      6.0
+TSLA   13220.2     False     -5.7
+SPCX   12443.9     False      NaN
+SNDK   11381.7     False     44.8
+AMZN   11199.1      True      7.7
+GOOGL  10365.7     False      0.6
+AVGO    9814.2     False     16.3
+META    9144.5      True      8.4
+GOOG    6618.3     False     -1.8
+INTC    6449.3     False     19.3
+TSM     6166.7     False     25.7
+MRVL    4432.7     False     43.7
+LLY     4135.3      True     25.0
+NBIS    3590.6     False     31.5
+PANW    3551.7      True     -3.0
+CRWV    3509.4     False      6.4
 ```
 
 ## Performance since start (model = synthetic leverage as in backtests; real = actual funds)
 
 | strategy | nights | model | real | last 5 real |
 |---|---|---|---|---|
-| V6 | 40 | -26.1% | -23.8% | -0.1 -0.2 -0.2 -1.7 -0.3 |
-| LegM | 40 | -23.0% | -19.1% | -0.2 -0.4 -0.4 -3.3 -0.6 |
-| V6A | 40 | -23.9% | -21.4% | -0.0 -0.5 +0.5 -1.2 -0.8 |
-| LegMA | 40 | -18.2% | -13.9% | -0.1 -1.0 +1.0 -2.4 -1.7 |
-| V8 | 40 | -12.4% | -10.3% | +0.4 -0.5 -0.8 -1.6 -0.4 |
-| V7 | 40 | -22.8% | -18.9% | -0.2 -0.4 -0.4 -3.3 -0.6 |
+| V6 | 41 | -25.7% | -23.3% | -0.2 -0.2 -1.7 -0.3 +0.6 |
+| LegM | 41 | -22.1% | -18.2% | -0.4 -0.4 -3.3 -0.6 +1.2 |
+| V6A | 41 | -23.9% | -21.4% | -0.5 +0.5 -1.2 -0.8 +0.0 |
+| LegMA | 41 | -18.2% | -13.9% | -1.0 +1.0 -2.4 -1.7 +0.0 |
+| V8 | 41 | -12.6% | -10.5% | -0.5 -0.8 -1.6 -0.4 -0.2 |
+| V7 | 41 | -21.8% | -17.9% | -0.4 -0.4 -3.3 -0.6 +1.2 |
