@@ -9484,7 +9484,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-14",
+   "model": -0.000699,
+   "instr": 0.000931
+  }
  },
  {
   "strategy": "LegM",
@@ -9526,7 +9530,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-14",
+   "model": -0.001397,
+   "instr": 0.001861
+  }
  },
  {
   "strategy": "V6A",
@@ -9547,7 +9555,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-14",
+   "model": -0.000751,
+   "instr": 0.000587
+  }
  },
  {
   "strategy": "LegMA",
@@ -9568,7 +9580,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-14",
+   "model": -0.001501,
+   "instr": 0.001173
+  }
  },
  {
   "strategy": "V8",
@@ -9603,11 +9619,215 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-14",
+   "model": 0.007812,
+   "instr": 0.00981
+  }
  },
  {
   "strategy": "V7",
   "date": "2026-12-11",
+  "pos": [
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMZN",
+    "instr": "AMZU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "PLTR",
+    "instr": "PLTU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AAPL",
+    "instr": "AAPU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": {
+   "exit_date": "2026-12-14",
+   "model": -0.001397,
+   "instr": 0.001861
+  }
+ },
+ {
+  "strategy": "V6",
+  "date": "2026-12-14",
+  "pos": [
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMZN",
+    "instr": "AMZU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "PLTR",
+    "instr": "PLTU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AAPL",
+    "instr": "AAPU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "LegM",
+  "date": "2026-12-14",
+  "pos": [
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMZN",
+    "instr": "AMZU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "PLTR",
+    "instr": "PLTU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AAPL",
+    "instr": "AAPU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V6A",
+  "date": "2026-12-14",
+  "pos": [
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "LegMA",
+  "date": "2026-12-14",
+  "pos": [
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V8",
+  "date": "2026-12-14",
+  "pos": [
+   {
+    "und": "XBI",
+    "instr": "LABU",
+    "w": 0.25,
+    "lev": 3,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V7",
+  "date": "2026-12-14",
   "pos": [
    {
     "und": "LLY",
