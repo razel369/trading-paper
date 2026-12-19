@@ -10277,7 +10277,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-18",
+   "model": -0.017192,
+   "instr": -0.018455
+  }
  },
  {
   "strategy": "LegM",
@@ -10319,7 +10323,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-18",
+   "model": -0.034385,
+   "instr": -0.03691
+  }
  },
  {
   "strategy": "V6A",
@@ -10361,7 +10369,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-18",
+   "model": -0.017192,
+   "instr": -0.018455
+  }
  },
  {
   "strategy": "LegMA",
@@ -10403,7 +10415,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-18",
+   "model": -0.034385,
+   "instr": -0.03691
+  }
  },
  {
   "strategy": "V8",
@@ -10459,11 +10475,285 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-18",
+   "model": -0.020437,
+   "instr": -0.021732
+  }
  },
  {
   "strategy": "V7",
   "date": "2026-12-17",
+  "pos": [
+   {
+    "und": "MU",
+    "instr": "MUU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AVGO",
+    "instr": "AVGX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMD",
+    "instr": "AMDL",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": {
+   "exit_date": "2026-12-18",
+   "model": -0.034385,
+   "instr": -0.03691
+  }
+ },
+ {
+  "strategy": "V6",
+  "date": "2026-12-18",
+  "pos": [
+   {
+    "und": "MU",
+    "instr": "MUU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AVGO",
+    "instr": "AVGX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMD",
+    "instr": "AMDL",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "LegM",
+  "date": "2026-12-18",
+  "pos": [
+   {
+    "und": "MU",
+    "instr": "MUU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AVGO",
+    "instr": "AVGX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMD",
+    "instr": "AMDL",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V6A",
+  "date": "2026-12-18",
+  "pos": [
+   {
+    "und": "MU",
+    "instr": "MUU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AVGO",
+    "instr": "AVGX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMD",
+    "instr": "AMDL",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "LegMA",
+  "date": "2026-12-18",
+  "pos": [
+   {
+    "und": "MU",
+    "instr": "MUU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AVGO",
+    "instr": "AVGX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMD",
+    "instr": "AMDL",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.2,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V8",
+  "date": "2026-12-18",
+  "pos": [
+   {
+    "und": "XLF",
+    "instr": "FAS",
+    "w": 0.25,
+    "lev": 3,
+    "kind": "on"
+   },
+   {
+    "und": "XBI",
+    "instr": "LABU",
+    "w": 0.25,
+    "lev": 3,
+    "kind": "on"
+   },
+   {
+    "und": "MU",
+    "instr": "MUU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AVGO",
+    "instr": "AVGX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "LLY",
+    "instr": "LLYX",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "AMD",
+    "instr": "AMDL",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   },
+   {
+    "und": "META",
+    "instr": "METU",
+    "w": 0.1,
+    "lev": 2,
+    "kind": "on"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V7",
+  "date": "2026-12-18",
   "pos": [
    {
     "und": "MU",
