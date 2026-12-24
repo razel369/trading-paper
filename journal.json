@@ -10857,7 +10857,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-22",
+   "model": -0.012036,
+   "instr": -0.012817
+  }
  },
  {
   "strategy": "LegM",
@@ -10899,7 +10903,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-22",
+   "model": -0.024073,
+   "instr": -0.025634
+  }
  },
  {
   "strategy": "V6A",
@@ -10934,7 +10942,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-22",
+   "model": -0.012858,
+   "instr": -0.013461
+  }
  },
  {
   "strategy": "LegMA",
@@ -10969,7 +10981,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-22",
+   "model": -0.025716,
+   "instr": -0.026922
+  }
  },
  {
   "strategy": "V8",
@@ -11018,7 +11034,11 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-22",
+   "model": -0.009062,
+   "instr": -0.012099
+  }
  },
  {
   "strategy": "V7",
@@ -11060,41 +11080,214 @@
     "kind": "on"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-22",
+   "model": -0.024073,
+   "instr": -0.025634
+  }
  },
  {
   "strategy": "V6",
   "date": "2026-12-22",
   "pos": [],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-23",
+   "model": 0.0,
+   "instr": 0.0
+  }
  },
  {
   "strategy": "LegM",
   "date": "2026-12-22",
   "pos": [],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-23",
+   "model": 0.0,
+   "instr": 0.0
+  }
  },
  {
   "strategy": "V6A",
   "date": "2026-12-22",
   "pos": [],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-23",
+   "model": 0.0,
+   "instr": 0.0
+  }
  },
  {
   "strategy": "LegMA",
   "date": "2026-12-22",
   "pos": [],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-23",
+   "model": 0.0,
+   "instr": 0.0
+  }
  },
  {
   "strategy": "V8",
   "date": "2026-12-22",
   "pos": [],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-23",
+   "model": 0.0,
+   "instr": 0.0
+  }
  },
  {
   "strategy": "V7",
   "date": "2026-12-22",
+  "pos": [
+   {
+    "und": "SPY",
+    "instr": "SPY",
+    "w": 0.1129,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "QQQ",
+    "instr": "QQQ",
+    "w": 0.0746,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "IWM",
+    "instr": "IWM",
+    "w": 0.1133,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "TLT",
+    "instr": "TLT",
+    "w": -0.2261,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "IEF",
+    "instr": "IEF",
+    "w": -0.4142,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "GLD",
+    "instr": "GLD",
+    "w": -0.0926,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "SLV",
+    "instr": "SLV",
+    "w": -0.0525,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "DBC",
+    "instr": "DBC",
+    "w": 0.1391,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "USO",
+    "instr": "USO",
+    "w": 0.061,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "UUP",
+    "instr": "UUP",
+    "w": 0.3181,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "EFA",
+    "instr": "EFA",
+    "w": 0.14,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "EEM",
+    "instr": "EEM",
+    "w": 0.0764,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "VNQ",
+    "instr": "VNQ",
+    "w": 0.1596,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "FXE",
+    "instr": "FXE",
+    "w": -0.4149,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "FXY",
+    "instr": "FXY",
+    "w": -0.5112,
+    "lev": 1,
+    "kind": "cc"
+   },
+   {
+    "und": "XLE",
+    "instr": "XLE",
+    "w": 0.0937,
+    "lev": 1,
+    "kind": "cc"
+   }
+  ],
+  "result": null
+ },
+ {
+  "strategy": "V6",
+  "date": "2026-12-23",
+  "pos": [],
+  "result": null
+ },
+ {
+  "strategy": "LegM",
+  "date": "2026-12-23",
+  "pos": [],
+  "result": null
+ },
+ {
+  "strategy": "V6A",
+  "date": "2026-12-23",
+  "pos": [],
+  "result": null
+ },
+ {
+  "strategy": "LegMA",
+  "date": "2026-12-23",
+  "pos": [],
+  "result": null
+ },
+ {
+  "strategy": "V8",
+  "date": "2026-12-23",
+  "pos": [],
+  "result": null
+ },
+ {
+  "strategy": "V7",
+  "date": "2026-12-23",
   "pos": [
    {
     "und": "SPY",
