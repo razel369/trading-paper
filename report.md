@@ -1,5 +1,5 @@
 # Paper trading — signal for the close of 2026-12-24
-_Generated 2026-12-24 20:44 New York time. Research only, not investment advice._
+_Generated 2026-12-25 20:42 New York time. Research only, not investment advice._
 
 ## Tonight's orders (buy MOC at the close, sell overnight legs MOO at the next open)
 
@@ -36,14 +36,32 @@ _Generated 2026-12-24 20:44 New York time. Research only, not investment advice.
 - trend FXY: exposure -51% of capital (long via YCL / short via YCS; divide by fund leverage) — hold
 - trend XLE: exposure +9% of capital (long via ERX / short via ERY; divide by fund leverage) — hold
 
-SOXX above 200-day MA: **False**. Leg M' picks: **none (cash)**
+SOXX above 200-day MA: **False**. Leg M' picks: **LLY, AVGO, AMD, META, CSCO**
 
 ### Leg M' ranking (top-20 by 20-day dollar volume)
 
 ```
-Empty DataFrame
-Columns: [dv20_$M, above200, m250_bp]
-Index: []
+       dv20_$M  above200  m250_bp
+NVDA   36030.1     False     13.7
+MU     28358.1     False     33.9
+SPCX   16039.8     False      NaN
+AAPL   14744.8      True      2.5
+TSLA   12942.2      True     -4.5
+MSFT   12325.8      True      8.6
+AVGO   11924.2      True     20.3
+AMD    11298.3      True     15.8
+AMZN   10414.9      True      8.4
+SNDK    9963.1     False     34.2
+GOOGL   9675.5     False      1.2
+META    9441.5      True     14.9
+GOOG    6303.9     False     -1.2
+INTC    5296.5     False     16.2
+TSM     4442.5     False     22.3
+LLY     4043.0      True     23.2
+MRVL    4032.3     False     40.3
+ORCL    3978.9     False     12.2
+PANW    3719.1      True     -2.2
+CSCO    3715.0      True     12.1
 ```
 
 ## Performance since start (model = synthetic leverage as in backtests; real = actual funds)
@@ -55,4 +73,4 @@ Index: []
 | V6A | 53 | -25.9% | -23.5% | -1.8 +0.2 -1.3 +0.0 +0.0 |
 | LegMA | 53 | -22.6% | -18.5% | -3.7 +0.4 -2.7 +0.0 +0.0 |
 | V8 | 53 | -15.1% | -13.6% | -2.2 +0.4 -1.2 +0.0 +0.0 |
-| V7 | 52 | -22.4% | -18.7% | +1.9 -3.7 +0.4 -2.6 +0.3 |
+| V7 | 53 | -22.2% | -18.6% | -3.7 +0.4 -2.6 +0.3 +0.2 |

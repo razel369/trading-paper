@@ -11426,7 +11426,11 @@
     "kind": "cc"
    }
   ],
-  "result": null
+  "result": {
+   "exit_date": "2026-12-24",
+   "model": 0.001831,
+   "instr": 0.001831
+  }
  },
  {
   "strategy": "V6",
