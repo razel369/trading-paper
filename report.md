@@ -1,78 +1,49 @@
-# Paper trading — signal for the close of 2026-12-28
-_Generated 2026-12-28 22:58 New York time. Research only, not investment advice._
+# Paper trading — signal for the close of 2026-12-29
+_Generated 2026-12-29 21:11 New York time. Research only, not investment advice._
 
 ## Tonight's orders (buy MOC at the close, sell overnight legs MOO at the next open)
 
 **V6** — 50% SOXL + 50% Leg M' (blind-passed)
-- 10% LLYX (2x LLY) — overnight
-- 10% AVGX (2x AVGO) — overnight
-- 10% AMDL (2x AMD) — overnight
-- 10% METU (2x META) — overnight
-- 10% CSCO (1x, no 2x fund) — overnight
+- cash
 
 **LegM** — Leg M' 100% (blind-passed)
-- 20% LLYX (2x LLY) — overnight
-- 20% AVGX (2x AVGO) — overnight
-- 20% AMDL (2x AMD) — overnight
-- 20% METU (2x META) — overnight
-- 20% CSCO (1x, no 2x fund) — overnight
+- cash
 
 **V6A** — V6, Leg M' picks only if m250 > 10 bp (round 13, forward test)
-- 10% LLYX (2x LLY) — overnight
-- 10% AVGX (2x AVGO) — overnight
-- 10% AMDL (2x AMD) — overnight
-- 10% METU (2x META) — overnight
-- 10% CSCO (1x, no 2x fund) — overnight
+- cash
 
 **LegMA** — Leg M' 100%, picks only if m250 > 10 bp (round 13, forward test)
-- 20% LLYX (2x LLY) — overnight
-- 20% AVGX (2x AVGO) — overnight
-- 20% AMDL (2x AMD) — overnight
-- 20% METU (2x META) — overnight
-- 20% CSCO (1x, no 2x fund) — overnight
+- cash
 
 **V8** — 50%: best 2 of 8 liquid 3x funds by m250 + 50% LegMA (round 15, forward test)
-- 25% UPRO (3x SPY) — overnight
-- 25% FAS (3x XLF) — overnight
-- 10% LLYX (2x LLY) — overnight
-- 10% AVGX (2x AVGO) — overnight
-- 10% AMDL (2x AMD) — overnight
-- 10% METU (2x META) — overnight
-- 10% CSCO (1x, no 2x fund) — overnight
+- cash
 
 **V7** — Leg M', trend sleeve when idle (withdrawn, comparison)
-- 20% LLYX (2x LLY) — overnight
-- 20% AVGX (2x AVGO) — overnight
-- 20% AMDL (2x AMD) — overnight
-- 20% METU (2x META) — overnight
-- 20% CSCO (1x, no 2x fund) — overnight
+- trend SPY: exposure +11% of capital (long via UPRO / short via SPXU; divide by fund leverage) — hold
+- trend QQQ: exposure +7% of capital (long via TQQQ / short via SQQQ; divide by fund leverage) — hold
+- trend IWM: exposure +11% of capital (long via TNA / short via TZA; divide by fund leverage) — hold
+- trend TLT: exposure -23% of capital (long via TMF / short via TMV; divide by fund leverage) — hold
+- trend IEF: exposure -42% of capital (long via TYD / short via TYO; divide by fund leverage) — hold
+- trend GLD: exposure -10% of capital (long via UGL / short via GLL; divide by fund leverage) — hold
+- trend SLV: exposure -5% of capital (long via AGQ / short via ZSL; divide by fund leverage) — hold
+- trend DBC: exposure +14% of capital (long via DBC / short via -; divide by fund leverage) — hold
+- trend USO: exposure +6% of capital (long via UCO / short via SCO; divide by fund leverage) — hold
+- trend UUP: exposure +32% of capital (long via UUP / short via UDN; divide by fund leverage) — hold
+- trend EFA: exposure +14% of capital (long via EFA / short via EFZ; divide by fund leverage) — hold
+- trend EEM: exposure +8% of capital (long via EDC / short via EDZ; divide by fund leverage) — hold
+- trend VNQ: exposure +16% of capital (long via DRN / short via DRV; divide by fund leverage) — hold
+- trend FXE: exposure -41% of capital (long via ULE / short via EUO; divide by fund leverage) — hold
+- trend FXY: exposure -50% of capital (long via YCL / short via YCS; divide by fund leverage) — hold
+- trend XLE: exposure +9% of capital (long via ERX / short via ERY; divide by fund leverage) — hold
 
-SOXX above 200-day MA: **False**. Leg M' picks: **LLY, AVGO, AMD, META, CSCO**
+SOXX above 200-day MA: **False**. Leg M' picks: **none (cash)**
 
 ### Leg M' ranking (top-20 by 20-day dollar volume)
 
 ```
-       dv20_$M  above200  m250_bp
-NVDA   35631.4     False     13.4
-MU     28383.1     False     32.7
-SPCX   16179.9     False      NaN
-AAPL   14733.1      True      2.7
-TSLA   12831.6      True     -4.4
-MSFT   12273.7      True      8.7
-AVGO   11978.4      True     20.8
-AMD    11180.2      True     15.8
-AMZN   10360.2      True      8.2
-SNDK    9864.4     False     33.7
-GOOGL   9611.7     False      1.0
-META    9408.2      True     14.7
-GOOG    6306.7     False     -1.4
-INTC    5282.9     False     15.7
-TSM     4419.7     False     22.1
-LLY     4013.5      True     23.1
-MRVL    3988.1     False     39.8
-ORCL    3987.4     False     12.0
-CSCO    3836.1      True     12.2
-PANW    3709.4      True     -2.2
+Empty DataFrame
+Columns: [dv20_$M, above200, m250_bp]
+Index: []
 ```
 
 ## Performance since start (model = synthetic leverage as in backtests; real = actual funds)
