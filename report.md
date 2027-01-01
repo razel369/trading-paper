@@ -1,5 +1,5 @@
-# Paper trading — signal for the close of 2026-12-30
-_Generated 2026-12-30 20:54 New York time. Research only, not investment advice._
+# Paper trading — signal for the close of 2026-12-31
+_Generated 2026-12-31 21:05 New York time. Research only, not investment advice._
 
 ## Tonight's orders (buy MOC at the close, sell overnight legs MOO at the next open)
 
@@ -50,9 +50,9 @@ Index: []
 
 | strategy | nights | model | real | last 5 real |
 |---|---|---|---|---|
-| V6 | 56 | -28.0% | -25.8% | +0.0 +0.0 +0.0 -0.7 +0.0 |
-| LegM | 56 | -26.9% | -23.5% | +0.0 +0.0 +0.0 -1.4 +0.0 |
-| V6A | 56 | -26.5% | -24.0% | +0.0 +0.0 +0.0 -0.7 +0.0 |
-| LegMA | 56 | -23.6% | -19.6% | +0.0 +0.0 +0.0 -1.4 +0.0 |
-| V8 | 56 | -15.7% | -14.3% | +0.0 +0.0 +0.0 -0.8 +0.0 |
-| V7 | 55 | -23.0% | -19.4% | -2.6 +0.3 +0.2 +0.4 -1.4 |
+| V6 | 57 | -28.0% | -25.8% | +0.0 +0.0 -0.7 +0.0 +0.0 |
+| LegM | 57 | -26.9% | -23.5% | +0.0 +0.0 -1.4 +0.0 +0.0 |
+| V6A | 57 | -26.5% | -24.0% | +0.0 +0.0 -0.7 +0.0 +0.0 |
+| LegMA | 57 | -23.6% | -19.6% | +0.0 +0.0 -1.4 +0.0 +0.0 |
+| V8 | 57 | -15.7% | -14.3% | +0.0 +0.0 -0.8 +0.0 +0.0 |
+| V7 | 56 | -23.6% | -20.0% | +0.3 +0.2 +0.4 -1.4 -0.8 |
